@@ -2,7 +2,7 @@
   "screen.screenshot_viewer.manage_screenshots": "Manage Screenshots...",
   "screen.screenshot_viewer.screenshot_manager.zoom": "Zoom Mode (Hold CTRL then scroll)",
   "screen.screenshot_viewer.screenshot_manager.fast_delete": "Fast Delete Mode",
-  "screen.screenshot_viewer.screenshot_manager.no_screenshots": "Looks like you have not taken any screenshot yet!",
+  "screen.screenshot_viewer.screenshot_manager.no_screenshots": "Looks like you have not taken any screenshots yet!",
   "screen.screenshot_viewer.screenshot_manager.delete_n_screenshots": "Delete %d screenshot(s)",
   "screen.screenshot_viewer.button.refresh": "Refresh Screenshots (press F5)",
   "screen.screenshot_viewer.button.config": "Configure...",
